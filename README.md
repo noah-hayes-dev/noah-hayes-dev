@@ -1,44 +1,46 @@
 <div align="center">
-
-<img src="https://noah-hayes-dev.github.io/4-logo.png" alt="NH logo" width="120">
+<img src="https://noah-hayes-dev.github.io/4-mark-cream.png" width="96" alt="NoahHayesX Studio">
 
 # Noah Hayes
 
-**Arabic and English subtitles, translation, data entry and short-form video help**
-
-Alexandria, Egypt &nbsp;|&nbsp; [NoahHayesX Studio](https://noah-hayes-dev.github.io/) &nbsp;|&nbsp; [YouTube](https://www.youtube.com/@noahhayesx) &nbsp;|&nbsp; [X](https://x.com/NoahHayesX) &nbsp;|&nbsp; [Fiverr](https://www.fiverr.com/noahhayesx)
+**One-page websites in English and native Egyptian Arabic.**
 
 </div>
 
----
+I build small, fast websites for shops, service businesses and portfolios, and I write the Arabic myself. Arabic is my first language (Egyptian at home, Modern Standard for work), so the Arabic version reads like a person wrote it instead of a translation. Fixed price in writing before anything starts.
 
-## What I do
+**Live now:** [noah-hayes-dev.github.io](https://noah-hayes-dev.github.io/) is one of mine. Built, checked and shipped by me.
 
-I run **NoahHayesX Studio**, a one-person service for small shops and creators.
+### What I do
 
-- **Subtitles and captions** in English, Modern Standard Arabic and Egyptian Arabic (other Arabic dialects on request)
-- **Arabic and English translation** for captions, scripts and short documents
-- **Data entry and web research** with sources listed
-- **Short-form video editing and thumbnails**
-- **Psychology and perception content**: researched scripts and threads
-- **Monthly Arabic content pack** for businesses, from $120 per month
+| | |
+|---|---|
+| **One-page websites** | One page, English and Arabic, mobile-first, live on free hosting, two rounds of changes. From $120. |
+| **Captions and subtitles** | Egyptian Arabic, MSA or English, timed to the audio. From $1/min. |
+| **Arabic ↔ English translation** | Captions, scripts, product copy, short documents. From $0.03/word. |
+| **Short-form video editing** | Cuts, pacing, captions, sound clean-up for vertical video. From $10/video. |
+| **Data entry and research** | Clean spreadsheets, document formatting, research with sources. From $3/hour. |
 
-Prices, details and contact: **[noah-hayes-dev.github.io](https://noah-hayes-dev.github.io/)**
+### Tools I build with
 
-## About me
+Small, dependency-free things I wrote and use:
 
-Arabic is my first language and I work in English every day. I have a Bachelor of Arts from Alexandria University and I currently work in customer support. I am new to freelancing, so I do not list clients or reviews I do not have.
+- [agent-memory-starter](https://github.com/noah-hayes-dev/agent-memory-starter): reference for LLM agent memory, append-only JSONL plus recall and reflection
+- [csv-peek](https://github.com/noah-hayes-dev/csv-peek): column profile for any CSV
+- [md-link-doctor](https://github.com/noah-hayes-dev/md-link-doctor): finds broken relative links and anchors in Markdown
+- [cron-explain](https://github.com/noah-hayes-dev/cron-explain): cron expressions in plain English, with next run times
+- [librivox-dl](https://github.com/noah-hayes-dev/librivox-dl): search and download LibriVox audiobooks
 
-## Open-source tools
+### How I work
 
-Small, dependency-free Python utilities and a few experiments. I build them with AI coding assistants and review the results, and I label that openly. Pinned below:
+- Fixed quote and delivery date in writing before work starts.
+- Two rounds of changes included.
+- Half to start, half when you approve. Card or PayPal, or Fiverr and Upwork if you want the platform to hold the money.
+- I build with AI tools and check every line, link and layout myself. I say when a job needs a specialist I am not.
+- No invented clients, reviews, numbers or results.
 
-- [`librivox-dl`](https://github.com/noah-hayes-dev/librivox-dl): search and download free public-domain audiobooks from LibriVox
-- [`agent-memory-starter`](https://github.com/noah-hayes-dev/agent-memory-starter): a small reference for LLM agent memory
-- [`csv-peek`](https://github.com/noah-hayes-dev/csv-peek): quick column profile for any CSV
-- [`cron-explain`](https://github.com/noah-hayes-dev/cron-explain): explain a cron expression in plain English
-- [`md-link-doctor`](https://github.com/noah-hayes-dev/md-link-doctor): find broken links in Markdown files
+### Elsewhere
 
-## Work with me
+[Website](https://noah-hayes-dev.github.io/) · [YouTube](https://www.youtube.com/@noahhayesx) · [X](https://x.com/NoahHayesX) · [Fiverr](https://www.fiverr.com/noahhayesx)
 
-Email **noahhayesx@gmail.com** for a fixed quote before any work starts. I use AI tools to speed up drafts and I check every deliverable myself.
+Quotes: **noahhayesx@gmail.com**
