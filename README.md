@@ -31,7 +31,7 @@ Arabic is my first language and I work in English every day. I have a Bachelor o
 
 ## Open-source tools
 
-Small, dependency-free Python utilities and a few experiments. I build them with AI coding assistants and review the results, and I label that openly. Pinned above:
+Small, dependency-free Python utilities and a few experiments. I build them with AI coding assistants and review the results, and I label that openly. Pinned below:
 
 - [`librivox-dl`](https://github.com/noah-hayes-dev/librivox-dl): search and download free public-domain audiobooks from LibriVox
 - [`agent-memory-starter`](https://github.com/noah-hayes-dev/agent-memory-starter): a small reference for LLM agent memory
